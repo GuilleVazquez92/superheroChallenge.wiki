@@ -41,10 +41,10 @@
    <td>Speed</td>
   </tr>
  <tr>
-    <td>strength</td>
+    <td>combat</td>
     <td>Integer</td>
     <td>No</td>
-   <td>Strength</td>
+   <td>Combat</td>
   </tr>
  <tr>
     <td>durability</td>
