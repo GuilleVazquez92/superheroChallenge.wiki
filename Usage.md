@@ -150,4 +150,4 @@
   </tr>
 
 </table>
-
+<p>In this way, making a request to the following endpoint <b>domain/api/superheros/show?paginate=15&page=2</b> we will obtain records 16 to 30</p>
