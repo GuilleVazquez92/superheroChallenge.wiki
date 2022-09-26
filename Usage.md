@@ -123,3 +123,4 @@
   </tr>
 
 </table>
+<p>Passing order => id will return the records ordered by id from smallest to largest</p>
