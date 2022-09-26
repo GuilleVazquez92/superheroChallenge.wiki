@@ -58,5 +58,23 @@
     <td>No</td>
    <td>Power</td>
   </tr>
+ <tr>
+    <td>race</td>
+    <td>String</td>
+    <td>No</td>
+    <td>Race</td>
+  </tr>
+ <tr>
+    <td>height_1</td>
+    <td>String</td>
+    <td>No</td>
+    <td>Height</td>
+  </tr>
+ <tr>
+    <td>weight_1</td>
+    <td>String</td>
+    <td>No</td>
+    <td>Weight</td>
+  </tr>
 
 </table>
