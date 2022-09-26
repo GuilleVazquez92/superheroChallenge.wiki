@@ -127,7 +127,7 @@
 
 # Pagination
 <p>In order to obtain records in a paginated way, the system has an initial pagination of 15 records per page automatically, if we want to change the number of records per page, we can do it in the following way:</p>
-<p>Proporcionar el filtro paginate con el numero de registros de queremos optener, esto retornara la cantidad de registros solicitados y adicionalmente en la parte inferior , nos detallara la cantidad de paginas que se generaron, pudiendo acceder a la pagina que deseemos y con los registros que queremos pasando los siguientes filtros</p>
+<p>Provide the paginate filter with the number of records we want to obtain, this will return the number of records requested and additionally at the bottom, it will detail the number of pages that were generated, being able to access the page we want and with the records we want passing the following filters</p>
 
 <table>
   <tr>
