@@ -9,3 +9,23 @@
 # Filters
 
 <p>There are 13 filters capable of being combined with each other or used independently.</p>
+<table>
+  <tr>
+    <th>Filters</th>
+    <th>Datatype</th>
+    <th>Required</th>
+   <th>Description</th>
+  </tr>
+  <tr>
+    <td>name</td>
+    <td>String</td>
+    <td>No</td>
+    <td>Short name</td>
+  </tr>
+  <tr>
+    <td>fullName</td>
+    <td>String</td>
+    <td>No</td>
+   <td>Full name</td>
+  </tr>
+</table>
