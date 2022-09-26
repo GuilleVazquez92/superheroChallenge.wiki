@@ -102,3 +102,6 @@
   </tr>
 
 </table>
+
+# Order
+<p>Additionally, you can sort the obtained records in ascending order, passing as a parameter the name of the column on which you want the order to work, this order can be combined with all the filters you want.</p>
