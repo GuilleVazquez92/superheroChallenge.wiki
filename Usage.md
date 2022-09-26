@@ -124,3 +124,6 @@
 
 </table>
 <p>Passing order => id will return the records ordered by id from smallest to largest</p>
+
+# Pagination
+<p>In order to obtain records in a paginated way, the system has an initial pagination of 15 records per page automatically, if we want to change the number of records per page, we can do it in the following way</p>
