@@ -18,7 +18,7 @@
   </tr>
  <tr>
     <td>id</td>
-    <td>String</td>
+    <td>Integer</td>
     <td>No</td>
     <td>Id</td>
   </tr>
