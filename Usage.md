@@ -105,3 +105,21 @@
 
 # Order
 <p>Additionally, you can sort the obtained records in ascending order, passing as a parameter the name of the column on which you want the order to work, this order can be combined with all the filters you want.</p>
+
+<table>
+  <tr>
+    <th>Filters</th>
+    <th>Datatype</th>
+    <th>Required</th>
+   <th>Description</th>
+  <th>Example</th>
+  </tr>
+ <tr>
+    <td>order</td>
+    <td>String</td>
+    <td>No</td>
+    <td>Enter here the column by which you want the order to be made</td>
+    <td>order => id</td>
+  </tr>
+
+</table>
