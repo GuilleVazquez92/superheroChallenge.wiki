@@ -35,10 +35,10 @@
    <td>Strength</td>
   </tr>
  <tr>
-    <td>strength</td>
+    <td>speed</td>
     <td>Integer</td>
     <td>No</td>
-   <td>Strength</td>
+   <td>Speed</td>
   </tr>
  <tr>
     <td>strength</td>
@@ -47,16 +47,16 @@
    <td>Strength</td>
   </tr>
  <tr>
-    <td>strength</td>
+    <td>durability</td>
     <td>Integer</td>
     <td>No</td>
-   <td>Strength</td>
+   <td>Durability</td>
   </tr>
  <tr>
-    <td>strength</td>
+    <td>power</td>
     <td>Integer</td>
     <td>No</td>
-   <td>Strength</td>
+   <td>Power</td>
   </tr>
 
 </table>
