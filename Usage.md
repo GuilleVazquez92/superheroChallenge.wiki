@@ -66,15 +66,33 @@
   </tr>
  <tr>
     <td>height_1</td>
-    <td>String</td>
+    <td>Integer</td>
     <td>No</td>
     <td>Height</td>
   </tr>
  <tr>
     <td>weight_1</td>
-    <td>String</td>
+    <td>Integer</td>
     <td>No</td>
     <td>Weight</td>
+  </tr>
+ <tr>
+    <td>eyeColor</td>
+    <td>String</td>
+    <td>No</td>
+    <td>Eye color</td>
+  </tr>
+ <tr>
+    <td>hairColor</td>
+    <td>String</td>
+    <td>No</td>
+    <td>Hair Color</td>
+  </tr>
+ <tr>
+    <td>publisher</td>
+    <td>String</td>
+    <td>No</td>
+    <td>Publisher</td>
   </tr>
 
 </table>
