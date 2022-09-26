@@ -119,7 +119,7 @@
     <td>String</td>
     <td>No</td>
     <td>Enter here the column by which you want the order to be made</td>
-    <td>order => id</td>
+    <td>order = id</td>
   </tr>
 
 </table>
@@ -127,4 +127,27 @@
 
 # Pagination
 <p>In order to obtain records in a paginated way, the system has an initial pagination of 15 records per page automatically, if we want to change the number of records per page, we can do it in the following way:</p>
-<p>Provide the paginate filter with the number of records we want to opt in to, this will return the number of records requested and additionally the following information</p>
+<p>Proporcionar el filtro paginate con el numero de registros de queremos optener, esto retornara la cantidad de registros solicitados y adicionalmente en la parte inferior , nos detallara la cantidad de paginas que se generaron, pudiendo acceder a la pagina que deseemos y con los registros que queremos pasando los siguientes filtros</p>
+
+<table>
+  <tr>
+    <th>Filters</th>
+    <th>Datatype</th>
+   <th>Description</th>
+  <th>Example</th>
+  </tr>
+ <tr>
+    <td>paginate</td>
+    <td>Integer</td>
+    <td>Enter the number of records you want to see</td>
+    <td>paginate = 15</td>
+  </tr>
+ <tr>
+    <td>page</td>
+    <td>Integer</td>
+    <td>Enter the page you want to access</td>
+    <td>page = 2</td>
+  </tr>
+
+</table>
+
