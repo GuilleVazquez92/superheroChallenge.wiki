@@ -28,4 +28,35 @@
     <td>No</td>
    <td>Full name</td>
   </tr>
+ <tr>
+    <td>strength</td>
+    <td>Integer</td>
+    <td>No</td>
+   <td>Strength</td>
+  </tr>
+ <tr>
+    <td>strength</td>
+    <td>Integer</td>
+    <td>No</td>
+   <td>Strength</td>
+  </tr>
+ <tr>
+    <td>strength</td>
+    <td>Integer</td>
+    <td>No</td>
+   <td>Strength</td>
+  </tr>
+ <tr>
+    <td>strength</td>
+    <td>Integer</td>
+    <td>No</td>
+   <td>Strength</td>
+  </tr>
+ <tr>
+    <td>strength</td>
+    <td>Integer</td>
+    <td>No</td>
+   <td>Strength</td>
+  </tr>
+
 </table>
